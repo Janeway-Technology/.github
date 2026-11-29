@@ -35,14 +35,18 @@ Linux made in Germany (Jaynix) in drei Varianten: Desktop, Server und Benutzerde
 | Repo | Worum es geht |
 |---|---|
 | [janeway-linux](https://github.com/Janeway-Technology/janeway-linux) | Sammelrepo Janeway Linux (Jaynix): Linux made in Germany als Desktop, Server und Benutzerdefiniert |
+| [janeway-linux-appinstaller](https://github.com/Janeway-Technology/janeway-linux-appinstaller) |  |
 | [janeway-linux-artwork](https://github.com/Janeway-Technology/janeway-linux-artwork) | Icon- und Cursor-Sets, Hintergründe und Schriften der Jaynix-Designs (privat) |
 | [janeway-linux-desktop](https://github.com/Janeway-Technology/janeway-linux-desktop) | Jaynix Settings, Jaynix Shell, Sitzung, eigene Themes und Design-Vorlagen, Test-Shell |
 | [janeway-linux-dotfiles](https://github.com/Janeway-Technology/janeway-linux-dotfiles) | Konfiguration des Jaynix-Entwicklungsrechners und Notizen |
 | [janeway-linux-installer](https://github.com/Janeway-Technology/janeway-linux-installer) | Janeway Linux: Installer, Live-ISO, jaynix-Befehl, Boot-Branding |
+| [janeway-linux-packages](https://github.com/Janeway-Technology/janeway-linux-packages) | Janeway Linux: Paketrepo [jaynix] (PKGBUILDs, Bau, Veröffentlichung) und automatische Updates |
+| [janeway-linux-permissions](https://github.com/Janeway-Technology/janeway-linux-permissions) | Berechtigungen von Flatpak-Apps (Flatseal-Ersatz) – App und Baustein für Jaynix Settings |
+| [janeway-linux-store](https://github.com/Janeway-Technology/janeway-linux-store) | Janeway Store: App Store für Janeway Linux (nur Flatpak, Rust/GTK4) |
 
 ## Janeway Suite
 
-Selbst gehostete Produktivitäts-Suite mit der KI-Assistentin Jane. Jede App und jeder Dienst hat ein eigenes Repo, die Übersicht liegt in der [Wurzel](https://github.com/Janeway-Technology/janeway-suite). 80 Repos.
+Selbst gehostete Produktivitäts-Suite mit der KI-Assistentin Jane. Jede App und jeder Dienst hat ein eigenes Repo, die Übersicht liegt in der [Wurzel](https://github.com/Janeway-Technology/janeway-suite). 81 Repos.
 
 <details><summary><b>Apps</b> (34)</summary>
 
@@ -166,11 +170,12 @@ Selbst gehostete Produktivitäts-Suite mit der KI-Assistentin Jane. Jede App und
 
 </details>
 
-<details><summary><b>Werkzeuge und Weiteres</b> (7)</summary>
+<details><summary><b>Werkzeuge und Weiteres</b> (8)</summary>
 
 | Repo | Worum es geht | Adresse |
 |---|---|---|
 | [janeway-aegis](https://github.com/Janeway-Technology/janeway-aegis) | Janeway Aegis: Security-Monitor für nexus und die Janeway Suite |  |
+| [janeway-claude-plugin](https://github.com/Janeway-Technology/janeway-claude-plugin) | Claude-Code-Plugin für Janeway Cloud: Skill und MCP-Server für Drive, Datenbanken, Workflows und Agenten, ohne Schlüssel im Repo *(öffentlich)* |  |
 | [janeway-control](https://github.com/Janeway-Technology/janeway-control) | jctl, das Admin-Werkzeug der Janeway Suite |  |
 | [janeway-craft-kit](https://github.com/Janeway-Technology/janeway-craft-kit) | Gemeinsame Quelle für die Janeway-Craft-Apps (Editor-Forks): Marke, Theme, Hülle |  |
 | [janeway-dev](https://github.com/Janeway-Technology/janeway-dev) | Login-geschütztes Gateway der Entwicklungsumgebung dev.janeway.io |  |
@@ -239,6 +244,9 @@ Unsere eigenen Websites und die Kundenseiten, Übersicht im [Sammelrepo](https:/
 | Repo | Worum es geht |
 |---|---|
 | [handy-spiegel](https://github.com/Janeway-Technology/handy-spiegel) | Android-Handy auf PC oder Fernseher spiegeln, mit wenig Verzögerung, Controller und ohne Kabel (GTK4-Oberfläche für scrcpy) *(öffentlich)* |
+| [janeway-calculator](https://github.com/Janeway-Technology/janeway-calculator) |  |
+| [janeway-clock](https://github.com/Janeway-Technology/janeway-clock) |  |
+| [janeway-phone](https://github.com/Janeway-Technology/janeway-phone) |  |
 | [janeway-wallpapers](https://github.com/Janeway-Technology/janeway-wallpapers) | Live-Hintergründe für Jane on Android und Linux: das Janeway-Signet als Punktraster, als reine Daten ohne App-Update *(öffentlich)* |
 | [janeway-widgets](https://github.com/Janeway-Technology/janeway-widgets) | Widgets für Jane on Android und Linux: Uhr, Weather, Calendar, Tasks und mehr in Janeway-Themes, als reine Daten ohne App-Update *(öffentlich)* |
 | [matrix-e2ee-bot](https://github.com/Janeway-Technology/matrix-e2ee-bot) | Self-hosted Matrix bot microservice with E2EE and REST API *(öffentlich)* |
