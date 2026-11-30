@@ -43,6 +43,7 @@ Linux made in Germany (Jaynix) in drei Varianten: Desktop, Server und Benutzerde
 | [janeway-linux-packages](https://github.com/Janeway-Technology/janeway-linux-packages) | Janeway Linux: Paketrepo [jaynix] (PKGBUILDs, Bau, Veröffentlichung) und automatische Updates |
 | [janeway-linux-permissions](https://github.com/Janeway-Technology/janeway-linux-permissions) | Berechtigungen von Flatpak-Apps (Flatseal-Ersatz) – App und Baustein für Jaynix Settings |
 | [janeway-linux-store](https://github.com/Janeway-Technology/janeway-linux-store) | Janeway Store: App Store für Janeway Linux (nur Flatpak, Rust/GTK4) |
+| [janeway-linux-welcome](https://github.com/Janeway-Technology/janeway-linux-welcome) |  |
 
 ## Janeway Suite
 
