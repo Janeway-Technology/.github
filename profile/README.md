@@ -42,6 +42,7 @@ Linux made in Germany (Jaynix) in drei Varianten: Desktop, Server und Benutzerde
 | [janeway-linux-installer](https://github.com/Janeway-Technology/janeway-linux-installer) | Janeway Linux: Installer, Live-ISO, jaynix-Befehl, Boot-Branding |
 | [janeway-linux-packages](https://github.com/Janeway-Technology/janeway-linux-packages) | Janeway Linux: Paketrepo [jaynix] (PKGBUILDs, Bau, Veröffentlichung) und automatische Updates |
 | [janeway-linux-permissions](https://github.com/Janeway-Technology/janeway-linux-permissions) | Berechtigungen von Flatpak-Apps (Flatseal-Ersatz) – App und Baustein für Jaynix Settings |
+| [janeway-linux-repo](https://github.com/Janeway-Technology/janeway-linux-repo) | Janeway Linux: Paketrepo [jaynix] (nur Release-Dateien, signiert) *(öffentlich)* |
 | [janeway-linux-store](https://github.com/Janeway-Technology/janeway-linux-store) | Janeway Store: App Store für Janeway Linux (nur Flatpak, Rust/GTK4) |
 | [janeway-linux-welcome](https://github.com/Janeway-Technology/janeway-linux-welcome) |  |
 
@@ -249,6 +250,7 @@ Unsere eigenen Websites und die Kundenseiten, Übersicht im [Sammelrepo](https:/
 | [janeway-clock](https://github.com/Janeway-Technology/janeway-clock) |  |  |
 | [janeway-phone](https://github.com/Janeway-Technology/janeway-phone) |  |  |
 | [janeway-router](https://github.com/Janeway-Technology/janeway-router) | Router: OpenAI-kompatible KI-API vor allen Modellen von ai-core, EU zuerst, Abrechnung in Credits | [router.janewaylabs.com/v1](https://router.janewaylabs.com/v1) |
+| [janeway-software](https://github.com/Janeway-Technology/janeway-software) |  |  |
 | [janeway-wallpapers](https://github.com/Janeway-Technology/janeway-wallpapers) | Live-Hintergründe für Jane on Android und Linux: das Janeway-Signet als Punktraster, als reine Daten ohne App-Update *(öffentlich)* |  |
 | [janeway-widgets](https://github.com/Janeway-Technology/janeway-widgets) | Widgets für Jane on Android und Linux: Uhr, Weather, Calendar, Tasks und mehr in Janeway-Themes, als reine Daten ohne App-Update *(öffentlich)* |  |
 | [matrix-e2ee-bot](https://github.com/Janeway-Technology/matrix-e2ee-bot) | Self-hosted Matrix bot microservice with E2EE and REST API *(öffentlich)* |  |
