@@ -248,6 +248,7 @@ Unsere eigenen Websites und die Kundenseiten, Übersicht im [Sammelrepo](https:/
 | [handy-spiegel](https://github.com/Janeway-Technology/handy-spiegel) | Android-Handy auf PC oder Fernseher spiegeln, mit wenig Verzögerung, Controller und ohne Kabel (GTK4-Oberfläche für scrcpy) *(öffentlich)* |  |
 | [janeway-calculator](https://github.com/Janeway-Technology/janeway-calculator) |  |  |
 | [janeway-clock](https://github.com/Janeway-Technology/janeway-clock) |  |  |
+| [janeway-coworking](https://github.com/Janeway-Technology/janeway-coworking) |  |  |
 | [janeway-phone](https://github.com/Janeway-Technology/janeway-phone) |  |  |
 | [janeway-router](https://github.com/Janeway-Technology/janeway-router) | Router: OpenAI-kompatible KI-API vor allen Modellen von ai-core, EU zuerst, Abrechnung in Credits | [router.janewaylabs.com/v1](https://router.janewaylabs.com/v1) |
 | [janeway-software](https://github.com/Janeway-Technology/janeway-software) |  |  |
