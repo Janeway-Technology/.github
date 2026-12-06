@@ -35,16 +35,7 @@ Linux made in Germany (Jaynix) in drei Varianten: Desktop, Server und Benutzerde
 | Repo | Worum es geht |
 |---|---|
 | [janeway-linux](https://github.com/Janeway-Technology/janeway-linux) | Sammelrepo Janeway Linux (Jaynix): Linux made in Germany als Desktop, Server und Benutzerdefiniert |
-| [janeway-linux-appinstaller](https://github.com/Janeway-Technology/janeway-linux-appinstaller) |  |
-| [janeway-linux-artwork](https://github.com/Janeway-Technology/janeway-linux-artwork) | Icon- und Cursor-Sets, Hintergründe und Schriften der Jaynix-Designs (privat) |
-| [janeway-linux-desktop](https://github.com/Janeway-Technology/janeway-linux-desktop) | Jaynix Settings, Jaynix Shell, Sitzung, eigene Themes und Design-Vorlagen, Test-Shell |
-| [janeway-linux-dotfiles](https://github.com/Janeway-Technology/janeway-linux-dotfiles) | Konfiguration des Jaynix-Entwicklungsrechners und Notizen |
-| [janeway-linux-installer](https://github.com/Janeway-Technology/janeway-linux-installer) | Janeway Linux: Installer, Live-ISO, jaynix-Befehl, Boot-Branding |
-| [janeway-linux-packages](https://github.com/Janeway-Technology/janeway-linux-packages) | Janeway Linux: Paketrepo [jaynix] (PKGBUILDs, Bau, Veröffentlichung) und automatische Updates |
-| [janeway-linux-permissions](https://github.com/Janeway-Technology/janeway-linux-permissions) | Berechtigungen von Flatpak-Apps (Flatseal-Ersatz) – App und Baustein für Jaynix Settings |
 | [janeway-linux-repo](https://github.com/Janeway-Technology/janeway-linux-repo) | Janeway Linux: Paketrepo [jaynix] (nur Release-Dateien, signiert) *(öffentlich)* |
-| [janeway-linux-store](https://github.com/Janeway-Technology/janeway-linux-store) | Janeway Store: App Store für Janeway Linux (nur Flatpak, Rust/GTK4) |
-| [janeway-linux-welcome](https://github.com/Janeway-Technology/janeway-linux-welcome) |  |
 
 ## Janeway Suite
 
@@ -197,7 +188,6 @@ Laufen ohne die Suite: Hosting, CMS mit Buchungsmodul, Warenwirtschaft und Shop,
 | [janeway-bookings](https://github.com/Janeway-Technology/janeway-bookings) | Channelmanager-Buchungsmodul für @janeway/cms (v1: Webplanner) |  |
 | [janeway-cms](https://github.com/Janeway-Technology/janeway-cms) | Janeway CMS: modulare, markenfähige CMS-Engine mit eigener Admin-Oberfläche, ein Docker-Image, je Marke eine Konfiguration | [cms.janeway.io](https://cms.janeway.io/) |
 | [janeway-commerce](https://github.com/Janeway-Technology/janeway-commerce) | Janeway Commerce: Warenwirtschaft und Shop (WWS) |  |
-| [janeway-dictate](https://github.com/Janeway-Technology/janeway-dictate) | Janeway Dictate: Push-to-Talk-Spracherkennung für GNOME und Linux mit faster-whisper *(öffentlich)* |  |
 | [janeway-hosting](https://github.com/Janeway-Technology/janeway-hosting) | Frontend der Managed-VPS-Plattform: Konfigurator, Server, SSH-Keys | [hosting.janewaylabs.com](https://hosting.janewaylabs.com/) |
 | [janeway-hosting-engine](https://github.com/Janeway-Technology/janeway-hosting-engine) | Control-Plane der Managed-VPS-Plattform: Bestellungen, Server beim Provider, Reconciler |  |
 
@@ -245,7 +235,6 @@ Unsere eigenen Websites und die Kundenseiten, Übersicht im [Sammelrepo](https:/
 
 | Repo | Worum es geht | Adresse |
 |---|---|---|
-| [handy-spiegel](https://github.com/Janeway-Technology/handy-spiegel) | Android-Handy auf PC oder Fernseher spiegeln, mit wenig Verzögerung, Controller und ohne Kabel (GTK4-Oberfläche für scrcpy) *(öffentlich)* |  |
 | [janeway-calculator](https://github.com/Janeway-Technology/janeway-calculator) |  |  |
 | [janeway-clock](https://github.com/Janeway-Technology/janeway-clock) |  |  |
 | [janeway-coworking](https://github.com/Janeway-Technology/janeway-coworking) |  |  |
@@ -254,6 +243,17 @@ Unsere eigenen Websites und die Kundenseiten, Übersicht im [Sammelrepo](https:/
 | [janeway-software](https://github.com/Janeway-Technology/janeway-software) |  |  |
 | [janeway-wallpapers](https://github.com/Janeway-Technology/janeway-wallpapers) | Live-Hintergründe für Jane on Android und Linux: das Janeway-Signet als Punktraster, als reine Daten ohne App-Update *(öffentlich)* |  |
 | [janeway-widgets](https://github.com/Janeway-Technology/janeway-widgets) | Widgets für Jane on Android und Linux: Uhr, Weather, Calendar, Tasks und mehr in Janeway-Themes, als reine Daten ohne App-Update *(öffentlich)* |  |
+| [jaynux-appinstaller](https://github.com/Janeway-Technology/jaynux-appinstaller) |  |  |
+| [jaynux-artwork](https://github.com/Janeway-Technology/jaynux-artwork) | Icon- und Cursor-Sets, Hintergründe und Schriften der Jaynix-Designs (privat) |  |
+| [jaynux-desktop](https://github.com/Janeway-Technology/jaynux-desktop) | Jaynix Settings, Jaynix Shell, Sitzung, eigene Themes und Design-Vorlagen, Test-Shell |  |
+| [jaynux-device-connect](https://github.com/Janeway-Technology/jaynux-device-connect) | Android-Handy auf PC oder Fernseher spiegeln, mit wenig Verzögerung, Controller und ohne Kabel (GTK4-Oberfläche für scrcpy) *(öffentlich)* |  |
+| [jaynux-dictate](https://github.com/Janeway-Technology/jaynux-dictate) | Janeway Dictate: Push-to-Talk-Spracherkennung für GNOME und Linux mit faster-whisper *(öffentlich)* |  |
+| [jaynux-dotfiles](https://github.com/Janeway-Technology/jaynux-dotfiles) | Konfiguration des Jaynix-Entwicklungsrechners und Notizen |  |
+| [jaynux-installer](https://github.com/Janeway-Technology/jaynux-installer) | Janeway Linux: Installer, Live-ISO, jaynix-Befehl, Boot-Branding |  |
+| [jaynux-packages](https://github.com/Janeway-Technology/jaynux-packages) | Janeway Linux: Paketrepo [jaynix] (PKGBUILDs, Bau, Veröffentlichung) und automatische Updates |  |
+| [jaynux-permissions](https://github.com/Janeway-Technology/jaynux-permissions) | Berechtigungen von Flatpak-Apps (Flatseal-Ersatz) – App und Baustein für Jaynix Settings |  |
+| [jaynux-software](https://github.com/Janeway-Technology/jaynux-software) | Janeway Store: App Store für Janeway Linux (nur Flatpak, Rust/GTK4) |  |
+| [jaynux-welcome](https://github.com/Janeway-Technology/jaynux-welcome) |  |  |
 | [matrix-e2ee-bot](https://github.com/Janeway-Technology/matrix-e2ee-bot) | Self-hosted Matrix bot microservice with E2EE and REST API *(öffentlich)* |  |
 | [telegram-signal-analyse](https://github.com/Janeway-Technology/telegram-signal-analyse) | Telegram-Signalanalyse: liest Signalgruppen, erkennt Handelssignale und prüft sie |  |
 <!-- org-listen:ende -->
